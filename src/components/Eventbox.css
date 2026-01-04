@@ -1,0 +1,17 @@
+.Card{
+    text-align: center;
+    height: fit-content;
+    width: 200px;
+    background-color: gainsboro;
+    padding: 10px;
+}
+.Card button{
+    background-color: rgb(24, 183, 231);
+    border: none;
+    width: 100%;
+    cursor: pointer;
+}
+.Card button:hover {
+    color: white;
+    background-color: black;
+}

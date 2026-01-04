@@ -1,0 +1,19 @@
+.serach{
+display: block;
+
+text-align: center;
+padding-top: 50px;
+}
+.serach input{
+    width: 400px;
+    height: 30px;
+    font-weight: bolder;
+    font-size: medium;
+}
+@media (min-width: 320px) and (max-width: 768px){
+    .serach input{
+        height: 15px;
+        width: 200px;
+        font-size: small;
+    }
+}

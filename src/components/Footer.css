@@ -1,0 +1,13 @@
+.footer{
+    background-color: rgb(24, 183, 231);
+    text-align: center;
+text-decoration: none;
+padding: 20px;
+font-size: medium;
+margin-top: 10px;
+font-weight: bold;
+}
+.footer ul{
+    list-style: none;
+    line-height: 25px;
+}

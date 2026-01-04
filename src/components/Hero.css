@@ -1,0 +1,12 @@
+.intro{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 50px;
+}
+.intro p {
+    line-height: 40px;
+}

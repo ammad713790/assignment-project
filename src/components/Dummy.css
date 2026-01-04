@@ -1,0 +1,15 @@
+.fake {
+padding-top: 30px;
+    text-align: center;
+    
+}
+.fake button{
+background-color: rgb(24, 183, 231);
+border: none;
+cursor: pointer;
+width: 100px;
+}
+.fake button:hover{
+    color: white;
+    background-color: black;
+}
